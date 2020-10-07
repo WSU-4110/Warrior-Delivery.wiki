@@ -1,12 +1,12 @@
 We discussed about functional and non-functional requirements, based on three interfaces for Student, University and Deliverer in the first phase.
 We assigned each team member about five functional and one non-functional requirement and discussed about the importance and details of each requirement in our meeting. <br/>
 We also created three main sprints as a milestone and categorized all SRS requirements in milestones.<br/>
-Below is a brief description of SRS title which has been assigned to each team member:
-##Sanaz:
-FR[3].  Place a Food Order
-FR[4].  Select Location and Delivery Style
-FR[6].  Status of orders
-NFR[3].  Ease of navigation
+Below is a brief description of SRS title which has been assigned to each team member:<br/>
+**Sanaz**:<br/>
+FR[3].  Place a Food Order.<br/>
+FR[4].  Select Location and Delivery Style.<br/>
+FR[6].  Status of orders.<br/>
+NFR[3].  Ease of navigation.<br/>
 ##Neelesh:
 NFR[7]. The services can handle a sufficient amount of orders at a time 
 NFR[6]. Must be compatible with accessibility features
