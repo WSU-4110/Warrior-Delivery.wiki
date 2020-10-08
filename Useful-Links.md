@@ -5,4 +5,6 @@ https://www.youtube.com/watch?v=HXV3zeQKqGY
 3. Kanban board github:
 https://www.youtube.com/watch?v=YxKhb3fxtsU
 4. Free webhosting
-https://www.000webhost.com/cheap-web-hosting 
+https://www.000webhost.com/cheap-web-hosting
+5. UML diagram:
+https://www.youtube.com/playlist?list=PLGLfVvz_LVvQ5G-LdJ8RLqe-ndo7QITYc 
