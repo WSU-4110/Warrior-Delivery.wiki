@@ -2,6 +2,6 @@
 * Affan, Miguel, Tim will do frontend/javascript
 * Sanaz, Mazin, Neelesh will do backend/database
 * Did sprint retrospective
--Start doing wiki notes
--Discussed overleaf
--Have a pre-presentation meeting on Wednesdays
+  -Start doing wiki notes
+  -Discussed overleaf
+  -Have a pre-presentation meeting on Wednesdays
