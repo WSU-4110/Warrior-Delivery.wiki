@@ -12,9 +12,9 @@ Things that went well:
 
 Things that did not go well
 * No work done on features and database related code
-*Need more knowledge on how to work on database related projects
+* Need more knowledge on how to work on database related projects
 
 Things to Change
-*Learn more about databases
+* Learn more about databases
 
 
